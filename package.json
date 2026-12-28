@@ -1,0 +1,17 @@
+{
+  "name": "remember-omega-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.mjs",
+    "demo": "node agent.mjs judge \"My dog is Rex\" \"What is my dog?\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@future-agi/omega-memory": "^1.15.3"
+  },
+  "type": "module"
+}
