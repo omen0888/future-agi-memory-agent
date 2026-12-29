@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "node test.mjs",
-    "demo": "node agent.mjs judge \"My dog is Rex\" \"What is my dog?\""
+    "demo": "node eval.mjs"
   },
   "keywords": [],
   "author": "",
